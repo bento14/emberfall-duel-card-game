@@ -1,4 +1,4 @@
-// ai.js — The Ash Warden: a readable opponent. He defends lanes he is losing,
+// ai.js — The Ash Warden (v2): a readable opponent. He defends lanes he is losing,
 // presses lanes he can win, chases sigils, saves pierce for shielded rounds
 // and mends when low. His INTENT is telegraphed before he acts, so you can
 // bluff a lane, bait his guard, and punish the lane he abandons.
