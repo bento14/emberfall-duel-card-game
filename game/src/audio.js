@@ -24,6 +24,8 @@ export const sfx = {
   clash() { tone(90, 0.4, "sine", 0.28, 45); tone(1400, 0.12, "square", 0.04, 700); },
   hurt()  { tone(320, 0.25, "sawtooth", 0.1, 110); },
   heal()  { tone(523, 0.18, "sine", 0.1); tone(784, 0.22, "sine", 0.1, null, 0.1); },
+  sigil() { tone(880, 0.16, "triangle", 0.12, 1320); tone(1760, 0.2, "sine", 0.07, null, 0.07); },
+  momentum() { [440, 554, 659, 880].forEach((f, i) => tone(f, 0.22, "triangle", 0.12, null, i * 0.09)); },
   win()   { [523, 659, 784, 1047].forEach((f, i) => tone(f, 0.34, "triangle", 0.14, null, i * 0.13)); },
   loss()  { [392, 330, 262, 196].forEach((f, i) => tone(f, 0.4, "triangle", 0.12, null, i * 0.16)); },
 };
